@@ -6,6 +6,7 @@ Each digest lists the previous day's arXiv papers that clear the memory gate des
 
 ## 2026-12
 
+- [2026-12-04](2026-12-04.md)
 - [2026-12-02](2026-12-02.md)
 - [2026-12-01](2026-12-01.md)
 

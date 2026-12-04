@@ -4,6 +4,120 @@
 # Everything here is machine-generated; edits are safe to discard.
 
 candidates:
+- arxiv: '2612.03651'
+  title: 'AutoCache: Agentic Search for LLM Prefix Cache Compression'
+  date: '2026-12-02'
+  url: https://arxiv.org/abs/2612.03651
+  section: llm
+  subcategory: kvcache
+  score: 5.2
+  arxiv_categories:
+  - cs.AI
+  abstract: Storing and reusing computed states allows LLM serving systems to avoid redundant prefill computation for shared prefixes, reducing time to first token. As context lengths and the number of reusable prefixes grow, however, limited cache capacity forces evictions and expensive recomputation, making storage efficiency critical. This challenge is further complicated by modern hybrid architectures …
+  found_on: '2026-12-04'
+- arxiv: '2612.03534'
+  title: 'LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning'
+  date: '2026-12-02'
+  url: https://arxiv.org/abs/2612.03534
+  section: vla
+  subcategory: vla-mem
+  score: 4.5
+  arxiv_categories:
+  - cs.RO
+  abstract: Many robot tasks require long-horizon memory, yet most vision-language-action (VLA) models condition only on current observations or a small set of past frames. We present LongContextVLA, a VLA model that reasons over hundreds of past images while maintaining real-time inference speed. Built on Qwen3.5-4B, LongContextVLA combines dense visual history with reasoning supervision that explicitly …
+  found_on: '2026-12-04'
+- arxiv: '2612.03803'
+  title: 'STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory'
+  date: '2026-12-02'
+  url: https://arxiv.org/abs/2612.03803
+  section: vlm
+  subcategory: episodic
+  score: 4.2
+  arxiv_categories:
+  - cs.AI
+  - cs.CV
+  abstract: Long-horizon sparse state evolution reasoning seeks to explain how environments, infrastructure, and biological states evolve from sparse, asynchronous observations. Unlike dense video understanding, this setting provides fragmented snapshots separated by long temporal gaps and acquired under varying conditions, requiring models to distinguish genuine state evolution from observation-induced …
+  found_on: '2026-12-04'
+- arxiv: '2612.02981'
+  title: 'ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation'
+  date: '2026-12-02'
+  url: https://arxiv.org/abs/2612.02981
+  section: vla
+  subcategory: nav
+  score: 4.2
+  arxiv_categories:
+  - cs.RO
+  abstract: End-to-end vision-language-action (VLA) policies entangle high-level semantic reasoning with embodiment-specific motor control, leading to severe performance drops under scene layout or robot morphology shifts. Modular tool-calling agents decouple low-level control, yet still rely on foundation models to track task state in text transcripts, judge visual groundings, and dispatch irreversible …
+  found_on: '2026-12-04'
+- arxiv: '2612.04275'
+  title: Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization
+  date: '2026-12-02'
+  url: https://arxiv.org/abs/2612.04275
+  section: llm
+  subcategory: kvcache
+  score: 3.9
+  arxiv_categories:
+  - cs.CV
+  abstract: Deploying vision-language models (VLMs) on memory-constrained GPUs motivates extremely low-bit KV cache quantization. In block-wise quantization of cached keys, the tokens in a block share a scale, so a single token can enlarge the quantization step size of the entire block, and the same key is reconstructed more or less accurately depending on which tokens share its block. This raises a central …
+  found_on: '2026-12-04'
+- arxiv: '2612.03541'
+  title: 'Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge'
+  date: '2026-12-02'
+  url: https://arxiv.org/abs/2612.03541
+  section: llm
+  subcategory: longterm
+  score: 1.4
+  arxiv_categories:
+  - cs.CL
+  abstract: Long-term conversational agents require memory systems that continuously acquire and maintain user-specific knowledge from unstructured dialogue histories. Existing LLM memory solutions often rely on flat text storage or coarse summaries, which suffer from redundancy and weak factual grounding, making it difficult to reason over evolving information in long-term interactions. To address this …
+  found_on: '2026-12-04'
+- arxiv: '2612.03740'
+  title: 'DUNE: Keeping Derived Memories Consistent with Changing Facts'
+  date: '2026-12-02'
+  url: https://arxiv.org/abs/2612.03740
+  section: llm
+  subcategory: longterm
+  score: 1.4
+  arxiv_categories:
+  - cs.AI
+  abstract: Research on long-term memory for agents increasingly studies how to replace an obsolete fact with its updated value. However, this overlooks a deeper problem, that is, updating a single stored fact can invalidate downstream conclusions, answers, or plans derived from it, even when their revised values are never explicitly stated. Drawing an analogy to materialized views and incremental view …
+  found_on: '2026-12-04'
+- arxiv: '2612.03522'
+  title: 'SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models'
+  date: '2026-12-02'
+  url: https://arxiv.org/abs/2612.03522
+  section: llm
+  subcategory: memory-arch
+  score: 1.3
+  arxiv_categories:
+  - cs.CV
+  - cs.AI
+  - cs.LG
+  abstract: Long-horizon memory-dependent manipulation requires Vision-Language-Action (VLA) models to remember past observations and executed actions. While existing methods attach a memory module to maintain visual history, adding more frames to their memory state increases computation and storage overhead without necessarily improving performance, and visual history alone does not record what the robot …
+  found_on: '2026-12-04'
+- arxiv: '2612.02985'
+  title: 'LinearSpec: Drafting from the Target''s Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models'
+  date: '2026-12-02'
+  url: https://arxiv.org/abs/2612.02985
+  section: llm
+  subcategory: kvcache
+  score: 1.3
+  arxiv_categories:
+  - cs.LG
+  - cs.CV
+  abstract: 'Speculative decoding speeds up vision-language models (VLMs) without changing their outputs, but block drafters such as DFlash scale poorly with context: each keeps its own key-value (KV) cache of the prompt, which costs GPU memory and prefill, and its acceptance falls as documents grow. Hybrid VLMs already hold a memory of the context: the fixed-size states of their Gated DeltaNet (GDN) layers …'
+  found_on: '2026-12-04'
+- arxiv: '2612.03084'
+  title: 'Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning'
+  date: '2026-12-02'
+  url: https://arxiv.org/abs/2612.03084
+  section: llm
+  subcategory: parametric
+  score: 1.3
+  arxiv_categories:
+  - cs.LG
+  abstract: The Mixture of Experts (MoE) framework is widely used in continual learning to mitigate catastrophic forgetting. MoEs typically combine a small inter-task shared parameter space with largely independent expert parameters. However, as the number of tasks increases, the shared space becomes a bottleneck, reintroducing forgetting, while fully independent experts require explicit task ID predictors …
+  found_on: '2026-12-04'
 - arxiv: '2612.01380'
   title: 'OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding'
   date: '2026-12-01'
@@ -4495,121 +4609,3 @@ candidates:
   - cs.CL
   abstract: 'Large language models (LLMs) reproduce a human working-memory signature on the N-back task: performance declines as memory load N increases, and errors concentrate on lures, items that repeat the current stimulus at a neighboring but incorrect serial position. We ask whether this shared behavioral signature reflects a shared mechanism. The literature offers two candidate accounts. On a precision …'
   found_on: '2026-10-16'
-- arxiv: '2610.21211'
-  title: An Agentic Framework for Proactive Robots with Procedural Assistance Memory
-  date: '2026-10-15'
-  url: https://arxiv.org/abs/2610.21211
-  section: unsorted
-  subcategory: unsorted
-  score: 0.0
-  arxiv_categories:
-  - cs.RO
-  abstract: Proactive robots should anticipate user needs and provide assistance before being explicitly asked. A straightforward approach is to infer human intentions from commonsense knowledge, but the same observed behavior can imply different needs across users, potentially leading to unwanted assistance. We observe that everyday routines in the real world exhibit recurring patterns, so learning these …
-  found_on: '2026-10-16'
-- arxiv: '2610.22014'
-  title: 'GraphBEAT: Graph-based Bucketized Event Aggregation Over Time for Early Risk Stratification of Gastrointestinal Cancers'
-  date: '2026-10-15'
-  url: https://arxiv.org/abs/2610.22014
-  section: unsorted
-  subcategory: unsorted
-  score: 0.0
-  arxiv_categories:
-  - cs.LG
-  - cs.AI
-  - eess.SP
-  abstract: Longitudinal electronic health records (EHRs) contain complementary diagnostic and laboratory information about patient health. However, irregularity, sparsity, heterogeneity, and incompleteness in documentation complicate EHR modeling. To address the problem, we introduce GraphBEAT (Graph-based Bucketized Event Aggregation over Time), a temporal graph representation learning framework that …
-  found_on: '2026-10-16'
-- arxiv: '2610.22065'
-  title: 'ABNAT: Attention-Based Noise-Aware Training for Robust Transformers on Analog Compute-in-Memory Systems'
-  date: '2026-10-15'
-  url: https://arxiv.org/abs/2610.22065
-  section: unsorted
-  subcategory: unsorted
-  score: 0.0
-  arxiv_categories:
-  - cs.LG
-  abstract: Transformer-based models have become the backbone of a wide range of tasks, but their intensive computation and data movement incur substantial energy overhead. Analog compute-in-memory (CIM) offers an energy-efficient alternative, yet its inherent hardware non-idealities perturb stored weights and can significantly degrade model performance. Although existing noise-aware training (NAT) methods …
-  found_on: '2026-10-16'
-- arxiv: '2610.19849'
-  title: 'DeltaStreamer: Towards Human-Like Agentic Streaming Video Understanding'
-  date: '2026-10-14'
-  url: https://arxiv.org/abs/2610.19849
-  section: vlm
-  subcategory: video
-  score: 4.2
-  arxiv_categories:
-  - cs.CV
-  - cs.AI
-  - cs.HC
-  abstract: We propose DeltaStreamer, a novel agentic framework for streaming video understanding inspired by how humans observe, remember, and investigate. Streaming video understanding requires a system to retain evidence before knowing which details future queries will need. Existing approaches often obscure event transitions and omit relevant details when compressing video history, and cannot recover …
-  found_on: '2026-10-15'
-- arxiv: '2610.20399'
-  title: 'Cortex: Consolidating Context into Parametric Memory'
-  date: '2026-10-14'
-  url: https://arxiv.org/abs/2610.20399
-  section: llm
-  subcategory: parametric
-  score: 3.9
-  arxiv_categories:
-  - cs.CL
-  - cs.AI
-  - cs.CV
-  abstract: Context can improve large language model performance, but these gains may be lost after context removal. Inspired by biological systems consolidation, we formulate Memory Consolidation (MC) as internalizing these gains while preserving non-target capabilities, connecting context-specified editing, skill learning, and behavioral steering under a common objective. We introduce a five-task-family …
-  found_on: '2026-10-15'
-- arxiv: '2610.19683'
-  title: Enhancing Latent World Models with Associative Memory
-  date: '2026-10-14'
-  url: https://arxiv.org/abs/2610.19683
-  section: llm
-  subcategory: recurrent
-  score: 3.9
-  arxiv_categories:
-  - cs.LG
-  - cs.CV
-  abstract: World models trained via latent dynamics offer a scalable path for embodied planning, yet existing methods suffer from representational collapse, computational overhead, and limited long-horizon capability. We introduce a memory-enhanced latent world model that augments JEPA-style prediction with a content-addressable memory bank. Our approach learns high-level representations directly from …
-  found_on: '2026-10-15'
-- arxiv: '2610.20022'
-  title: 'Memorizing Who, Knowing How: Benchmarking Personal and Procedural Memory for Persistent Assistants'
-  date: '2026-10-14'
-  url: https://arxiv.org/abs/2610.20022
-  section: llm
-  subcategory: agent-exp
-  score: 3.9
-  arxiv_categories:
-  - cs.AI
-  abstract: 'Memory systems for persistent personal agents must move beyond isolated memories, maintaining both personal memory about whom they serve and procedural memory about how to act. Crucially, in harness-based personal assistance, procedures or skills are inherently user-conditioned: personal context determines which procedures apply, how they are instantiated, and when they should change. Existing …'
-  found_on: '2026-10-15'
-- arxiv: '2610.20004'
-  title: Provable Transformer Context Compression for In-Context Reinforcement Learning
-  date: '2026-10-14'
-  url: https://arxiv.org/abs/2610.20004
-  section: llm
-  subcategory: kvcache
-  score: 3.9
-  arxiv_categories:
-  - cs.LG
-  - cs.AI
-  abstract: 'Transformers can perform in-context reinforcement learning without parameter updates. However, existing theoretical constructions often require context sizes that grow with the number of sampled transitions, leading to increasing memory costs in large-scale problems. This raises a fundamental scalability question: how much context is intrinsically necessary to carry out such learning? We answer …'
-  found_on: '2026-10-15'
-- arxiv: '2610.20571'
-  title: 'Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation'
-  date: '2026-10-14'
-  url: https://arxiv.org/abs/2610.20571
-  section: vla
-  subcategory: spatial-map
-  score: 1.5
-  arxiv_categories:
-  - cs.CV
-  abstract: Long-form agentic video generation must turn a screenplay into shots that remain spatially and temporally consistent across nonconsecutive requests. Passing prompts or recent frames between shots does not provide a shared spatial frame for revisiting a scene or a time-indexed record for replaying an earlier event. We present Any Time, Any Space (ATAS), which compiles a screenplay into shot …
-  found_on: '2026-10-15'
-- arxiv: '2610.19502'
-  title: 'Holi-Spatial 360: Generative Reconstruction from Sparse Panoramas for Spatial Rendering and Intelligence'
-  date: '2026-10-14'
-  url: https://arxiv.org/abs/2610.19502
-  section: vla
-  subcategory: spatial-map
-  score: 1.5
-  arxiv_categories:
-  - cs.CV
-  abstract: Spatial intelligence requires scalable 3D environments that are both photorealistic and semantically grounded, yet existing indoor datasets are dominated by room-scale captures and costly LiDAR acquisition. Online real-estate platforms offer abundant panoramas of diverse multi-room homes, but sparse viewpoints and texture-poor regions make reconstruction severely under-constrained. We introduce …
-  found_on: '2026-10-15'
