@@ -2,11 +2,11 @@
 
 # Awesome Memory Bank
 
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) ![Papers](https://img.shields.io/badge/papers-172-blue?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--12-brightgreen?style=flat-square) ![License](https://img.shields.io/badge/license-CC0_1.0-lightgrey?style=flat-square)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) ![Papers](https://img.shields.io/badge/papers-172-blue?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--13-brightgreen?style=flat-square) ![License](https://img.shields.io/badge/license-CC0_1.0-lightgrey?style=flat-square)
 
 > A curated, auto-updated collection of papers on memory in foundation models -- long-term and episodic memory, memory architectures, retrieval and consolidation -- split across LLM/Agent, VLM and VLA systems.
 
-**172 papers** · **LLM: 79** · **VLM: 46** · **VLA: 47** · Last updated: **2026-12-12**
+**172 papers** · **LLM: 79** · **VLM: 46** · **VLA: 47** · Last updated: **2026-12-13**
 
 📡 **[Daily arXiv feed](daily/)** — refreshed every morning with new papers matched against the taxonomy below.
 
@@ -148,7 +148,7 @@ Other views: **[Timeline](TIMELINE.md)** · **[By institution](BY_INSTITUTION.md
 | **Neural Subspace Reallocation: Continual Learning as Retrieval-Based Subspace Memory Management**<br><sub>Reframes continual learning as managing a memory of parameter subspaces.</sub> | — | ![Jun 29, 2026](https://img.shields.io/badge/Jun_29%2C_2026-blue?style=flat-square) | [Paper](https://arxiv.org/abs/2606.30067) |
 | **Why Limit the Residual Stream to Layers and Not Tokens? Persistent Memory for Continuous Latent Reasoning**<br><sub>Extends the residual stream across tokens, giving latent reasoning a persistent scratchpad.</sub> | — | ![Jun 5, 2026](https://img.shields.io/badge/Jun_5%2C_2026-blue?style=flat-square) | [Paper](https://arxiv.org/abs/2606.07720) |
 | ⭐ **Titans: Learning to Memorize at Test Time**<br><sub>A neural long-term memory trained online at inference, with surprise-driven writes and decay.</sub> | Google | ![Dec 31, 2024](https://img.shields.io/badge/Dec_31%2C_2024-blue?style=flat-square) | [Paper](https://arxiv.org/abs/2501.00663) |
-| **Memory Layers at Scale**<br><sub>Trainable key-value memory layers that add factual capacity without adding FLOPs.</sub> | Meta | ![Dec 12, 2024](https://img.shields.io/badge/Dec_12%2C_2024-blue?style=flat-square) | [Paper](https://arxiv.org/abs/2412.09764) |
+| **Memory Layers at Scale**<br><sub>Trainable key-value memory layers that add factual capacity without adding FLOPs.</sub> | Meta | ![Dec 12, 2024](https://img.shields.io/badge/Dec_12%2C_2024-lightgrey?style=flat-square) | [Paper](https://arxiv.org/abs/2412.09764) |
 
 ### Agent Experience & Skill Memory (7)
 
