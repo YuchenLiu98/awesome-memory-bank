@@ -4,6 +4,194 @@
 # Everything here is machine-generated; edits are safe to discard.
 
 candidates:
+- arxiv: '2612.27765'
+  title: 'Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression'
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.27765
+  section: llm
+  subcategory: kvcache
+  score: 7.8
+  arxiv_categories:
+  - cs.LG
+  - cs.CL
+  - cs.DC
+  abstract: Key-value (KV) cache compression is essential for long-context language model inference, yet preserving current attention outputs does not necessarily preserve future attention behavior. In softmax attention, discrepancies in historical partition mass can remain invisible to static compression objectives and become consequential when new tokens are appended. We develop a continuation-aware …
+  found_on: '2026-12-18'
+- arxiv: '2612.27983'
+  title: Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.27983
+  section: llm
+  subcategory: kvcache
+  score: 7.8
+  arxiv_categories:
+  - cs.AI
+  - cs.OS
+  abstract: Smartphones, laptops, and embedded GPUs run LLM inference alongside other applications, including games, cameras, and computer vision pipelines, all of which compete for compute, memory, and thermal headroom. On a Galaxy S25 running Qwen2.5-1.5B with a commercial 3D game, the game's frame rate drops from 90 FPS to as low as 28 FPS, while LLM decode latency increases by 3.5x. Under severe memory …
+  found_on: '2026-12-18'
+- arxiv: '2612.29118'
+  title: Quantifying Modality Contribution in Continuous User Memory
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.29118
+  section: llm
+  subcategory: longterm
+  score: 5.6
+  arxiv_categories:
+  - cs.AI
+  - cs.CL
+  - cs.HC
+  abstract: Personalized desktop agents must transform continuous, multimodal traces of user activity into a memory that contains enough useful information for retrieval while remaining compact over time. However, it remains unclear which observation modalities capture the most useful user knowledge, how complementary those modalities are, and how repeated observations should be consolidated without losing …
+  found_on: '2026-12-18'
+- arxiv: '2612.28129'
+  title: 'Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation'
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.28129
+  section: vla
+  subcategory: spatial-map
+  score: 4.5
+  arxiv_categories:
+  - cs.RO
+  abstract: Lifelong object navigation requires embodied agents to solve successive tasks in persistent environments while retaining and reusing knowledge acquired from experience. Existing methods build semantic and geometric memories from egocentric observations, then use VLMs to retrieve targets or select unexplored frontiers. Yet these local memories are fragmented and updated without global …
+  found_on: '2026-12-18'
+- arxiv: '2612.29028'
+  title: 'MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management'
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.29028
+  section: llm
+  subcategory: longterm
+  score: 4.2
+  arxiv_categories:
+  - cs.AI
+  abstract: Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to particular tasks. Although effective within their target settings, such designs require repeated policy engineering as …
+  found_on: '2026-12-18'
+- arxiv: '2612.29415'
+  title: 'DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models'
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.29415
+  section: llm
+  subcategory: kvcache
+  score: 3.9
+  arxiv_categories:
+  - cs.CL
+  - cs.LG
+  - cs.SD
+  abstract: Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends …
+  found_on: '2026-12-18'
+- arxiv: '2612.27996'
+  title: 'Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions'
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.27996
+  section: llm
+  subcategory: memory-arch
+  score: 3.9
+  arxiv_categories:
+  - cs.AI
+  - cs.OS
+  abstract: 'A developer driving a coding agent such as Claude Code from many terminals has dozens of long-lived sessions, each a JavaScript-runtime process that is rarely busy. We report a deployed design that manages their memory at the agent lifecycle layer, not primarily by kernel paging: a session''s state lives in a transcript, so it can be shut down and resumed in seconds, and what the OS lacks is the …'
+  found_on: '2026-12-18'
+- arxiv: '2612.28115'
+  title: 'Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations'
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.28115
+  section: llm
+  subcategory: retrieval
+  score: 3.6
+  arxiv_categories:
+  - cs.AI
+  abstract: 'Conversational validity is non-monotonic: a later utterance can invalidate an earlier commitment. Candidate-local retrieval support moves the other way, since extending the history cannot lower a stored item''s score unless its record is rewritten or the scorer reads supersession relations. We call the mismatch the Monotonic Retrieval Paradox (MRP): a superseded commitment loses validity, keeps …'
+  found_on: '2026-12-18'
+- arxiv: '2612.28948'
+  title: 'Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling'
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.28948
+  section: llm
+  subcategory: longterm
+  score: 1.4
+  arxiv_categories:
+  - cs.AI
+  - cs.HC
+  abstract: Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in …
+  found_on: '2026-12-18'
+- arxiv: '2612.28330'
+  title: 'FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration'
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.28330
+  section: llm
+  subcategory: longterm
+  score: 1.4
+  arxiv_categories:
+  - cs.LG
+  abstract: Device-edge collaborative LLM inference under KV-only interfaces, where an on-device small language model shares precomputed key-value caches from long, noisy private histories with a stronger edge LLM while raw text remains local, has become an important paradigm for personalized assistants. Within this collaboration, directly transferring precomputed caches avoids redundant edge prefilling …
+  found_on: '2026-12-18'
+- arxiv: '2612.27979'
+  title: 'Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs'
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.27979
+  section: llm
+  subcategory: kvcache
+  score: 1.3
+  arxiv_categories:
+  - cs.CL
+  abstract: Hybrid LLMs reduce KV cache memory by replacing many attention layers with recurrent layers. However, their fixed-size recurrent states still occupy substantial memory and incur significant memory traffic from repeated reads and writes during decoding, especially at large batch sizes. Although these states are low-rank at individual steps, we find that their dominant subspaces drift over time, …
+  found_on: '2026-12-18'
+- arxiv: '2612.28739'
+  title: 'FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding'
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.28739
+  section: llm
+  subcategory: kvcache
+  score: 1.3
+  arxiv_categories:
+  - cs.LG
+  abstract: Linear attention replaces the growing key-value cache of Transformers with a fixed-size recurrent state, but repeatedly accessing this state can still incur substantial memory traffic during batched decoding. Low-rank approximation offers a natural way to reduce this cost. However, maintaining such representations online is challenging due to the cost of repeated singular value decompositions …
+  found_on: '2026-12-18'
+- arxiv: '2612.28910'
+  title: 'GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation'
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.28910
+  section: llm
+  subcategory: retrieval
+  score: 1.2
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  - cs.CV
+  abstract: 'GUI agents trained on large corpora of mobile trajectories can solve diverse user tasks, yet adapting them to a specific application without increasing inference latency remains challenging. Exploring the application offline, storing application-specific knowledge, and retrieving relevant experience during navigation offers a promising solution, raising a key question: which previously observed …'
+  found_on: '2026-12-18'
+- arxiv: '2612.29342'
+  title: 'SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation'
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.29342
+  section: unsorted
+  subcategory: unsorted
+  score: 0.0
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  abstract: While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we …
+  found_on: '2026-12-18'
+- arxiv: '2612.28301'
+  title: An Effective Energy Consumption Prediction Model in Robot-assisted Additive Manufacturing Using Physics-informed LSTM Neural Network
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.28301
+  section: unsorted
+  subcategory: unsorted
+  score: 0.0
+  arxiv_categories:
+  - cs.RO
+  abstract: Robot-assisted additive manufacturing (AM) has been widely adopted in industrial applications, particularly for fabricating large-scale parts. This requires long-duration robotic operation and irregular motor motion, making energy consumption (EC) modeling particularly challenging. Existing robotic dynamics analysis and pure data-driven approaches fail to capture the nonlinear EC patterns under …
+  found_on: '2026-12-18'
+- arxiv: '2612.28144'
+  title: 'Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems'
+  date: '2026-12-17'
+  url: https://arxiv.org/abs/2612.28144
+  section: unsorted
+  subcategory: unsorted
+  score: 0.0
+  arxiv_categories:
+  - cs.AI
+  abstract: Agent memory systems consolidate information from many sources into one persistent store that an agent later consults when answering. However, consolidation also makes revocation hard. Most memory systems only offer a delete function, which can leave revoked content in place (over-retention) or remove content that other sources still support (over-redaction). In this paper, we measure both errors …
+  found_on: '2026-12-18'
 - arxiv: '2612.26075'
   title: 'Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation'
   date: '2026-12-16'
@@ -155,6 +343,40 @@ candidates:
   - cs.AI
   abstract: 'Memory systems for assistants extract facts about people from conversations, and many of the words that pick out those people take their referent from the speaker: "my mom is a nurse", said by two people, is two facts about two women. We ask whether memory systems keep such referents apart. In 50,793 annotated person mentions from a television corpus, 63.6% are first or second person, and …'
   found_on: '2026-12-17'
+- arxiv: '2612.27552'
+  title: 'acumen: optimizing package-specific agentic skills'
+  date: '2026-12-16'
+  url: https://arxiv.org/abs/2612.27552
+  section: llm
+  subcategory: longterm
+  score: 1.4
+  arxiv_categories:
+  - cs.AI
+  - cs.SE
+  abstract: General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on relevant tasks or whether agents even decide to load them. Here, we introduce acumen, a framework for developing and optimizing package-specific skills through iterative, …
+  found_on: '2026-12-18'
+- arxiv: '2612.27501'
+  title: Keep or Fold? Routed Memory in a Small Speech Encoder, and Two Pitfalls of Small Architecture Comparisons
+  date: '2026-12-16'
+  url: https://arxiv.org/abs/2612.27501
+  section: llm
+  subcategory: kvcache
+  score: 1.3
+  arxiv_categories:
+  - cs.CL
+  abstract: 'Routed memory lets a sequence layer decide, token by token, whether to keep a token in an exact key-value cache or fold it into a fixed-size recurrent state. We test it in speech recognition with five CTC encoders of about 29M parameters, trained identically for 12,000 steps on 100 hours of speaker-filtered Kazakh: a bidirectional Transformer and Conformer, a causal Conformer, and the causal …'
+  found_on: '2026-12-18'
+- arxiv: '2612.27264'
+  title: 'MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds'
+  date: '2026-12-16'
+  url: https://arxiv.org/abs/2612.27264
+  section: unsorted
+  subcategory: unsorted
+  score: 0.0
+  arxiv_categories:
+  - cs.CV
+  abstract: Building interactive and simulation-ready 3D worlds from limited observations is a central goal of world models. Prevailing video generation-centered methods constrain spatial consistency, geometric fidelity, and inference costs. In this work, we introduce a reconstruction-native world model, MoWorld-1.5, which unifies generative observation expansion and explicit 3D reconstruction, producing a …
+  found_on: '2026-12-18'
 - arxiv: '2612.24625'
   title: 'CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers'
   date: '2026-12-15'
@@ -4392,229 +4614,3 @@ candidates:
   - cs.LG
   abstract: In large-scale payment networks, entities (card, merchant, etc.) and their interactions play a key role in transaction anomaly detection. However, transaction patterns between different entities usually change more frequently than the production model refresh schedule. Meanwhile, entity embedding tables suffer from high-cardinality and sparse interaction issues. To resolve the above challenges, …
   found_on: '2026-11-06'
-- arxiv: '2611.07554'
-  title: 'The Memory Trap: Language Agents Overgeneralize from Benign Interactions'
-  date: '2026-11-05'
-  url: https://arxiv.org/abs/2611.07554
-  section: llm
-  subcategory: longterm
-  score: 1.4
-  arxiv_categories:
-  - cs.CL
-  - cs.AI
-  - cs.LG
-  abstract: Language agents increasingly use persistent memory to record user preferences and procedures across sessions. We show that memory from benign interactions can cause unsafe or unreliable behavior on later tasks. We call this failure the memory trap. To study this issue, we compare behavior in sessions with and without memory across six frontier models (including Claude Sonnet, Opus, and Fable …
-  found_on: '2026-11-06'
-- arxiv: '2611.07464'
-  title: 'FINCOSMOS: An Open-World Evaluation Paradigm for Agents in Finance'
-  date: '2026-11-05'
-  url: https://arxiv.org/abs/2611.07464
-  section: llm
-  subcategory: longterm
-  score: 1.4
-  arxiv_categories:
-  - cs.AI
-  - cs.CL
-  - q-fin.CP
-  abstract: 'Language agents increasingly work for users on the open Web, and finance is where trusting them is hardest. The data must come from the Web, the strategy lives in the user''s head, and correctness depends on time, so an agent can fail silently: a strategy the user never asked for, unverified data, or a backtest that uses the future yields a report as convincing as a correct one. Existing …'
-  found_on: '2026-11-06'
-- arxiv: '2611.07935'
-  title: Towards Scalable Diagnostic-Driven Whole-Slide Image Retrieval for Pathology Archives
-  date: '2026-11-05'
-  url: https://arxiv.org/abs/2611.07935
-  section: llm
-  subcategory: longterm
-  score: 1.4
-  arxiv_categories:
-  - cs.CV
-  - cs.AI
-  abstract: The growing adoption of digital pathology has rapidly expanded collections of hematoxylin-and-eosin whole-slide images, yet efficient navigation through these archives remains challenging, as metadata is often inconsistent or unavailable. Content-based image retrieval addresses this challenge by identifying similar cases directly from visual representations instead of manual annotations or …
-  found_on: '2026-11-06'
-- arxiv: '2611.07695'
-  title: Equivariant Deep Learning in Direct-Product Space for Electronic-Structure Hamiltonian Prediction
-  date: '2026-11-05'
-  url: https://arxiv.org/abs/2611.07695
-  section: llm
-  subcategory: memory-arch
-  score: 1.3
-  arxiv_categories:
-  - cs.LG
-  - cond-mat.mtrl-sci
-  - cs.AI
-  abstract: Most existing equivariant architectures for Hamiltonian prediction propagate features in direct-sum spaces of irreducible spherical tensors, whereas the target Hamiltonian is naturally an operator block in a direct-product representation over local orbital and spin bases. This representation mismatch fragments contiguous Hamiltonian blocks, obscures direct manipulation of orbital couplings, and …
-  found_on: '2026-11-06'
-- arxiv: '2611.08334'
-  title: Cultural Adaptation within Repeated Social Interactions
-  date: '2026-11-05'
-  url: https://arxiv.org/abs/2611.08334
-  section: unsorted
-  subcategory: unsorted
-  score: 0.0
-  arxiv_categories:
-  - cs.CL
-  abstract: Much of human culture is tacit and is typically learned through situated social interaction. As LLMs are deployed as interactive agents across diverse communities, assessing their cultural competence demands moving beyond existing question-answering approaches, shifting from what they know to how they adapt. In this work, we broaden the scope of cultural adaptation in NLP by investigating whether …
-  found_on: '2026-11-06'
-- arxiv: '2611.08341'
-  title: Enhancing Local and Global Structure in Compressed AI Agent Memory
-  date: '2026-11-05'
-  url: https://arxiv.org/abs/2611.08341
-  section: unsorted
-  subcategory: unsorted
-  score: 0.0
-  arxiv_categories:
-  - cs.AI
-  abstract: 'AI agents store text as embedding vectors and compress them at scale. A compression is accepted when each item''s nearest neighbors survive, but agents also consolidate, delete, and compare memories, tasks that depend on which items lie far apart. We evaluate both ends with two label-free fidelities from our prior work: the local fidelity $L$ at 10 neighbors and the global fidelity $G$ at 30 to 50 …'
-  found_on: '2026-11-06'
-- arxiv: '2611.06715'
-  title: 'Reasoning over Non-Parametric Memory in Multilingual LLMs: A Cognitive-Based Analysis of Relational Knowledge'
-  date: '2026-11-04'
-  url: https://arxiv.org/abs/2611.06715
-  section: llm
-  subcategory: retrieval
-  score: 4.8
-  arxiv_categories:
-  - cs.CL
-  - cs.AI
-  abstract: Retrieval-augmented generation (RAG) assumes that language models can reason over relations stated in their context rather than fall back on associations memorized during pretraining. We study this evidence-conditioned relational reasoning in isolation, with the facts supplied directly in the prompt rather than retrieved. \textsc{Rel-Bloom} is a controlled multilingual diagnostic of 450 …
-  found_on: '2026-11-05'
-- arxiv: '2611.06380'
-  title: Does Context Compression Preserve Refusal Alignment?
-  date: '2026-11-04'
-  url: https://arxiv.org/abs/2611.06380
-  section: llm
-  subcategory: kvcache
-  score: 3.9
-  arxiv_categories:
-  - cs.AI
-  - cs.CL
-  abstract: Context compression reduces inference cost by encoding inputs into compact representations while preserving semantic content. An open question is whether semantic preservation alone is sufficient to maintain downstream behaviours such as refusal alignment. We investigate this question and find that encoder-based compression systematically weakens refusal behaviour in instruction-tuned language …
-  found_on: '2026-11-05'
-- arxiv: '2611.06113'
-  title: Semantic Prior-Guided Incomplete Cross-Modal Retrieval with Noisy Labels
-  date: '2026-11-04'
-  url: https://arxiv.org/abs/2611.06113
-  section: vlm
-  subcategory: mm-arch
-  score: 2.6
-  arxiv_categories:
-  - cs.CV
-  abstract: Cross-modal retrieval (CMR) aims to bridge the semantic gaps between modalities by learning shared representations. Unfortunately, due to the dynamism and inconsistencies in real-world data acquisition, multimodal datasets frequently encounter severe modality incompleteness. Existing incomplete CMR methods adhere to a label-driven paradigm, relying heavily on categorical annotations as the …
-  found_on: '2026-11-05'
-- arxiv: '2611.06768'
-  title: 'PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World'
-  date: '2026-11-04'
-  url: https://arxiv.org/abs/2611.06768
-  section: llm
-  subcategory: longterm
-  score: 1.4
-  arxiv_categories:
-  - cs.RO
-  abstract: Coding agents powered by models such as GPT-6-Astra connect spatial reasoning with executable robot behavior, raising the question of how such agents can produce lasting improvements in robot capabilities from physical interaction. In this work, we study embodied recursive self-improvement (RSI) through real-world exploration, code refinement, and deployment using PyRUA-REAL, a framework in which …
-  found_on: '2026-11-05'
-- arxiv: '2611.06084'
-  title: Shallow Encoding Emits Deep Memories
-  date: '2026-11-04'
-  url: https://arxiv.org/abs/2611.06084
-  section: llm
-  subcategory: kvcache
-  score: 1.3
-  arxiv_categories:
-  - cs.LG
-  - cs.DC
-  abstract: 'Hybrid language models interleave a few softmax-attention layers with many linear-attention or state-space layers, so every layer keeps a memory of earlier tokens: a key-value cache or a fixed-size recurrent state. Serving them spends more compute and high-bandwidth memory on these memories than the output requires. The prefill runs every layer for every prompt token, and every decode step loads …'
-  found_on: '2026-11-05'
-- arxiv: '2611.05791'
-  title: 'FlyHash for LLM Agent Memory: An Empirical Validation and a New Application'
-  date: '2026-11-04'
-  url: https://arxiv.org/abs/2611.05791
-  section: llm
-  subcategory: retrieval
-  score: 1.2
-  arxiv_categories:
-  - cs.AI
-  - cs.LG
-  abstract: Large language model (LLM) agents increasingly rely on external memory stores to retain information across conversations, typically via dense vector embeddings searched with approximate nearest-neighbor methods. The fruit fly's olfactory circuit computes a locality-sensitive hash of sensory input using a strikingly different mechanism - sparse random projection followed by winner-take-all …
-  found_on: '2026-11-05'
-- arxiv: '2611.06475'
-  title: 'Robocasa-Mem: Benchmarking Environment and Process Memory in Long-Horizon Mobile Manipulation'
-  date: '2026-11-04'
-  url: https://arxiv.org/abs/2611.06475
-  section: unsorted
-  subcategory: unsorted
-  score: 0.0
-  arxiv_categories:
-  - cs.RO
-  abstract: In the real world, mobile manipulation robots must perform complex object interactions and make multi-step decisions, often relying on task-relevant information that is no longer observable. However, existing benchmarks provide limited evaluation of such memory-dependent decision-making in mobile manipulation. To address this gap, we introduce RoboCasa-Mem, a new benchmark comprising nine mobile …
-  found_on: '2026-11-05'
-- arxiv: '2611.06049'
-  title: 'Reglos: A Self-Evolving Personal Memory Agent with Recursive Self-Improvement'
-  date: '2026-11-04'
-  url: https://arxiv.org/abs/2611.06049
-  section: unsorted
-  subcategory: unsorted
-  score: 0.0
-  arxiv_categories:
-  - cs.AI
-  abstract: Personal agents draw on past conversations to tailor their responses to each user. Their memory systems store and update what each user says, and coding agents now also rewrite the harness that turns this memory into the model's context. Such patches risk overfitting, because one tested only on the failures it targets can fix those cases and help nowhere else. We present Reglos, a training-free …
-  found_on: '2026-11-05'
-- arxiv: '2611.04137'
-  title: 'LoopKV: Loop-Aware KV Cache Compression for Serving Looped Transformers'
-  date: '2026-11-03'
-  url: https://arxiv.org/abs/2611.04137
-  section: llm
-  subcategory: kvcache
-  score: 7.8
-  arxiv_categories:
-  - cs.LG
-  - cs.CL
-  - cs.DC
-  abstract: Looped transformers apply a shared block several times per token to improve accuracy without adding parameters. For models such as Ouro that keep a separate key-value (KV) cache per loop, cache memory limits the batch size that amortizes repeated weight reads. Uniform-bit quantization and fixed rules per loop do not allocate precision according to each layer's sensitivity in each loop. …
-  found_on: '2026-11-04'
-- arxiv: '2611.05304'
-  title: 'LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers'
-  date: '2026-11-03'
-  url: https://arxiv.org/abs/2611.05304
-  section: llm
-  subcategory: kvcache
-  score: 3.9
-  arxiv_categories:
-  - cs.LG
-  - cs.AI
-  - cs.CL
-  abstract: Looped transformers are a parameter-efficient alternative to standard transformers for language modeling. By reapplying the same layers across multiple loop steps, recent looped language models match the performance of non-looped models several times their size. While this architecture effectively reduces parameter memory, each loop step still stores its own keys and values, so the key-value (KV) …
-  found_on: '2026-11-04'
-- arxiv: '2611.04493'
-  title: Physical Diffusion Policy via MPM-Guided 3D Gaussian Simulation
-  date: '2026-11-03'
-  url: https://arxiv.org/abs/2611.04493
-  section: llm
-  subcategory: longterm
-  score: 1.4
-  arxiv_categories:
-  - cs.RO
-  abstract: Learning robust manipulation policies for diverse everyday objects remains challenging because objects with different materials exhibit distinct deformation and contact dynamics. While diffusion policies provide a powerful framework for modeling multimodal manipulation behaviors, they typically lack explicit physical reasoning and may produce averaged actions when facing heterogeneous objects. We …
-  found_on: '2026-11-04'
-- arxiv: '2611.04867'
-  title: 'One Assistant, Many Memories: Benchmarking Real-World Group Assistance When Recall Is Not Enough'
-  date: '2026-11-03'
-  url: https://arxiv.org/abs/2611.04867
-  section: llm
-  subcategory: eval
-  score: 1.2
-  arxiv_categories:
-  - cs.CL
-  - cs.AI
-  abstract: 'The value of memory lies not only in recall but in using it to provide appropriate assistance. Recent benchmarks test memory use in personalisation and agentic tasks, but seldom evaluate assistance without fixed answers or integration across multiple participants. Group chats make both challenges more acute: an assistant must integrate information from multiple members, track revisions and …'
-  found_on: '2026-11-04'
-- arxiv: '2611.05376'
-  title: 'From Autonomous Agents to Cognitive Symbionts: Toward AI-Augmented Human Intelligence'
-  date: '2026-11-03'
-  url: https://arxiv.org/abs/2611.05376
-  section: unsorted
-  subcategory: unsorted
-  score: 0.0
-  arxiv_categories:
-  - cs.CL
-  - cs.AI
-  abstract: For a decade, progress in artificial intelligence has been measured by how much a machine can do on its own. Large foundation models now write code and run multistep tasks, and personal agents act on a person's behalf. Yet people still forget what they once knew, miss what they are not looking at, fail to find the right words, and face hard choices without the benefit of their own history, …
-  found_on: '2026-11-04'
