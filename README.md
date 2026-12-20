@@ -2,11 +2,11 @@
 
 # Awesome Memory Bank
 
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) ![Papers](https://img.shields.io/badge/papers-172-blue?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--19-brightgreen?style=flat-square) ![License](https://img.shields.io/badge/license-CC0_1.0-lightgrey?style=flat-square)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) ![Papers](https://img.shields.io/badge/papers-172-blue?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--20-brightgreen?style=flat-square) ![License](https://img.shields.io/badge/license-CC0_1.0-lightgrey?style=flat-square)
 
 > A curated, auto-updated collection of papers on memory in foundation models -- long-term and episodic memory, memory architectures, retrieval and consolidation -- split across LLM/Agent, VLM and VLA systems.
 
-**172 papers** · **LLM: 79** · **VLM: 46** · **VLA: 47** · Last updated: **2026-12-19**
+**172 papers** · **LLM: 79** · **VLM: 46** · **VLA: 47** · Last updated: **2026-12-20**
 
 📡 **[Daily arXiv feed](daily/)** — refreshed every morning with new papers matched against the taxonomy below.
 
@@ -351,7 +351,7 @@ Other views: **[Timeline](TIMELINE.md)** · **[By institution](BY_INSTITUTION.md
 | --- | --- | --- | --- |
 | **PHASER: Phase-Aware and Semantic Experience Replay for Vision-Language-Action Models**<br><sub>Experience replay tuned to manipulation phases, so new skills do not erase old ones.</sub> | HKUST, Allen Institute for AI | ![Jun 2, 2026](https://img.shields.io/badge/Jun_2%2C_2026-blue?style=flat-square) | [Paper](https://arxiv.org/abs/2606.03598) |
 | **Learning From Failures: Efficient Reinforcement Learning Control with Episodic Memory**<br><sub>Episodic memory of early terminations turns wasted rollouts into training signal.</sub> | Jiaotong University | ![Mar 7, 2026](https://img.shields.io/badge/Mar_7%2C_2026-blue?style=flat-square) | [Paper](https://arxiv.org/abs/2603.07110) |
-| **STRAP: Robot Sub-Trajectory Retrieval for Augmented Policy Learning**<br><sub>Sub-trajectory level retrieval from large robot datasets, a practical experience memory for policies.</sub> | UT Austin, Stanford | ![Dec 19, 2024](https://img.shields.io/badge/Dec_19%2C_2024-blue?style=flat-square) | [Paper](https://arxiv.org/abs/2412.15182) |
+| **STRAP: Robot Sub-Trajectory Retrieval for Augmented Policy Learning**<br><sub>Sub-trajectory level retrieval from large robot datasets, a practical experience memory for policies.</sub> | UT Austin, Stanford | ![Dec 19, 2024](https://img.shields.io/badge/Dec_19%2C_2024-lightgrey?style=flat-square) | [Paper](https://arxiv.org/abs/2412.15182) |
 | **Retrieval-Augmented Decision Transformer: External Memory for In-context RL**<br><sub>An external memory of past sub-trajectories, letting a decision transformer do in-context RL.</sub> | Johannes Kepler University Linz | ![Oct 9, 2024](https://img.shields.io/badge/Oct_9%2C_2024-lightgrey?style=flat-square) | [Paper](https://arxiv.org/abs/2410.07071) |
 | **Retrieval-Augmented Embodied Agents**<br><sub>Gives embodied agents a policy memory to query rather than relearning known behaviours.</sub> | Purdue, University of Michigan | ![Apr 17, 2024](https://img.shields.io/badge/Apr_17%2C_2024-lightgrey?style=flat-square) | [Paper](https://arxiv.org/abs/2404.11699) |
 
