@@ -4,6 +4,169 @@
 # Everything here is machine-generated; edits are safe to discard.
 
 candidates:
+- arxiv: '2612.36761'
+  title: Learning a Spatial Memory Codec for Video World Models
+  date: '2026-12-22'
+  url: https://arxiv.org/abs/2612.36761
+  section: vla
+  subcategory: spatial-map
+  score: 4.5
+  arxiv_categories:
+  - cs.CV
+  abstract: 'Generative video world models are emerging as a foundation for interactive agents, simulators, and creative tools that synthesize visual trajectories through spatial environments. Scaling such models to long trajectories requires more than local temporal coherence: when a place is revisited, the model must recover visual information from much earlier observations. Since keeping all observations …'
+  found_on: '2026-12-23'
+- arxiv: '2612.36341'
+  title: 'Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models'
+  date: '2026-12-22'
+  url: https://arxiv.org/abs/2612.36341
+  section: vlm
+  subcategory: mm-arch
+  score: 3.9
+  arxiv_categories:
+  - cs.CV
+  - cs.RO
+  abstract: Video-pretrained World-Action Models (WAMs) leverage learned visual dynamics for robotic control, while recent memory-augmented approaches extend their access to interaction history through visual memory. However, preserving historical observations does not explicitly ensure the persistent maintenance and updating of instruction-relevant task states. Historical observations provide evidence of …
+  found_on: '2026-12-23'
+- arxiv: '2612.37363'
+  title: 'Info-Store: Multimodal Information Stores for Long Context Compression'
+  date: '2026-12-22'
+  url: https://arxiv.org/abs/2612.37363
+  section: llm
+  subcategory: kvcache
+  score: 3.9
+  arxiv_categories:
+  - cs.AI
+  abstract: Long multimodal context compression enables the reuse of compact multimodal document representations across multiple queries, avoiding repeated full-context processing. However, existing methods, including trainable memories, often suffer substantial performance degradation compared to full-context processing. We propose info-store, a framework that decouples document knowledge retention from …
+  found_on: '2026-12-23'
+- arxiv: '2612.36145'
+  title: 'TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval'
+  date: '2026-12-22'
+  url: https://arxiv.org/abs/2612.36145
+  section: llm
+  subcategory: retrieval
+  score: 3.6
+  arxiv_categories:
+  - cs.AI
+  - cs.IR
+  abstract: LLM agents must deliver relevant evidence from growing interaction histories within limited reader contexts. Preserved interactions can still be excluded during retrieval and context selection. TagGraph preserves source interactions and indexes them with grounded hierarchical Who, What, When, Where, Why, and Extra tags. Explicit candidate admission, ranking, and whole-body packing make evidence …
+  found_on: '2026-12-23'
+- arxiv: '2612.37610'
+  title: 'Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent'
+  date: '2026-12-22'
+  url: https://arxiv.org/abs/2612.37610
+  section: vla
+  subcategory: spatial-map
+  score: 1.5
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  abstract: When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a …
+  found_on: '2026-12-23'
+- arxiv: '2612.36166'
+  title: 'MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs'
+  date: '2026-12-22'
+  url: https://arxiv.org/abs/2612.36166
+  section: vla
+  subcategory: spatial-map
+  score: 1.5
+  arxiv_categories:
+  - cs.RO
+  abstract: Everyday tasks are often partially observable, and people handle them by finding unobserved objects through active perception and returning to observed ones through spatial memory. However, prior robot policies focus on only one of the two. We hypothesize that coordinating visual search and memory-guided return within one vision-language-action (VLA) policy improves task performance over either …
+  found_on: '2026-12-23'
+- arxiv: '2612.36217'
+  title: 'BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory'
+  date: '2026-12-22'
+  url: https://arxiv.org/abs/2612.36217
+  section: llm
+  subcategory: multiagent
+  score: 1.4
+  arxiv_categories:
+  - cs.CL
+  - cs.AI
+  abstract: AI coworkers in a team's chat channels need one shared memory for many people over many months. The hard problem for that memory is conflict, not recall. A new fact on one topic can silently invalidate an older judgment on another, and two people can disagree. We present BeliefGraph, a memory layer that detects such cross-topic conflicts when a fact is written, independent of any query, and …
+  found_on: '2026-12-23'
+- arxiv: '2612.37536'
+  title: 'Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents'
+  date: '2026-12-22'
+  url: https://arxiv.org/abs/2612.37536
+  section: llm
+  subcategory: longterm
+  score: 1.4
+  arxiv_categories:
+  - cs.AI
+  abstract: Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together …
+  found_on: '2026-12-23'
+- arxiv: '2612.37520'
+  title: A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis
+  date: '2026-12-22'
+  url: https://arxiv.org/abs/2612.37520
+  section: llm
+  subcategory: longterm
+  score: 1.4
+  arxiv_categories:
+  - cs.AI
+  - hep-ex
+  abstract: Partial wave analysis (PWA) is an essential tool in the study of hadron spectroscopy, enabling determinations of the quantum numbers, masses, widths, and couplings of hadron states by fitting coherent amplitude models to data. With increasing data statistics and model complexity, PWA becomes time-consuming and computationally demanding, posing a major challenge for conventional expert-driven …
+  found_on: '2026-12-23'
+- arxiv: '2612.37377'
+  title: Experience-Guided Behavior Adaptation for Large Language Models
+  date: '2026-12-22'
+  url: https://arxiv.org/abs/2612.37377
+  section: llm
+  subcategory: retrieval
+  score: 1.2
+  arxiv_categories:
+  - cs.CL
+  - cs.AI
+  abstract: Large language models (LLMs) cannot accumulate experience across interactions without parameter updates. Retrieval-augmented generation and memory-based approaches attempt to leverage past interactions but typically rely on semantic similarity alone and ignore whether experiences actually improve performance. We introduce an uncertainty-aware guidance framework that distills compact guidance from …
+  found_on: '2026-12-23'
+- arxiv: '2612.37124'
+  title: 'MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters'
+  date: '2026-12-22'
+  url: https://arxiv.org/abs/2612.37124
+  section: llm
+  subcategory: retrieval
+  score: 1.2
+  arxiv_categories:
+  - cs.CL
+  - cs.AI
+  - cs.IR
+  abstract: Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often names the entity that connects a passage to the original question. On identical candidate sets from …
+  found_on: '2026-12-23'
+- arxiv: '2612.36063'
+  title: Mitigating Memorized Prior via Knowledge Retrieval Suppression in Vision-Language Models
+  date: '2026-12-22'
+  url: https://arxiv.org/abs/2612.36063
+  section: unsorted
+  subcategory: unsorted
+  score: 0.0
+  arxiv_categories:
+  - cs.CV
+  abstract: 'Vision-language models (VLMs) are built on large language models (LLMs) and inherit their knowledge of the world. However, this memorized knowledge often overrides what the image shows: given a peacock with three legs, VLMs still answer two. Existing mitigation methods treat this as a vision problem, modifying the visual input or the attention to visual tokens. Yet, they barely reduce such …'
+  found_on: '2026-12-23'
+- arxiv: '2612.36782'
+  title: 'A Lesson Is a Hypothesis: Gated Counterfactual Memory for Co-Evolving LLM Game Agents'
+  date: '2026-12-22'
+  url: https://arxiv.org/abs/2612.36782
+  section: unsorted
+  subcategory: unsorted
+  score: 0.0
+  arxiv_categories:
+  - cs.AI
+  abstract: A game agent knows when it loses, but the outcome alone tells it little about which part of its code should change. Humans learn from failures through reflection; LLM-driven agents attempt the same, yet plausible explanations can misidentify costly decisions and introduce misleading advice into memory. We present DCB, a memory mechanism that grounds reflection in program execution. Inspired by …
+  found_on: '2026-12-23'
+- arxiv: '2612.36465'
+  title: 'ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation'
+  date: '2026-12-22'
+  url: https://arxiv.org/abs/2612.36465
+  section: unsorted
+  subcategory: unsorted
+  score: 0.0
+  arxiv_categories:
+  - cs.AI
+  - cs.HC
+  abstract: Recent advances in Multimodal Large Language Models (MLLMs) have enabled mobile GUI agents to autonomously perform complex tasks. However, existing agents predominantly follow the ReAct-based paradigm, repeatedly invoking MLLMs for perception, reasoning, and action generation, incurring substantial latency and token consumption. Memory-augmented approaches reuse interaction trajectories but still …
+  found_on: '2026-12-23'
 - arxiv: '2612.34311'
   title: 'MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents'
   date: '2026-12-21'
@@ -177,6 +340,75 @@ candidates:
   - cs.AI
   abstract: Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supervision does not explicitly distinguish the contributions of individual search-memory conversations …
   found_on: '2026-12-22'
+- arxiv: '2612.35894'
+  title: 'Pace Your Tokens: Efficient Embodied Search in Open-world Indoor Scenes'
+  date: '2026-12-21'
+  url: https://arxiv.org/abs/2612.35894
+  section: vla
+  subcategory: spatial-map
+  score: 1.5
+  arxiv_categories:
+  - cs.CV
+  - cs.RO
+  abstract: Embodied search in unknown environments requires agents to reason about where a target is likely to be under partial observability and limited resources. Vision-language models (VLMs) supply this reasoning zero-shot, yet each decision incurs a model call whose cost grows with the evidence the agent must retain across searches. We introduce PacedNav, a search agent whose persistent scene memory …
+  found_on: '2026-12-23'
+- arxiv: '2612.35226'
+  title: 'STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models'
+  date: '2026-12-21'
+  url: https://arxiv.org/abs/2612.35226
+  section: vla
+  subcategory: nav
+  score: 1.4
+  arxiv_categories:
+  - cs.RO
+  - cs.CV
+  abstract: Open-vocabulary 3D scene graphs enable rich semantic querying, yet while they excel in simulation, they remain fragile in physical deployments. Dense geometric-semantic fusion tightly couples open-set features with metric geometry, leaving representations vulnerable to real-world localization noise, depth artifacts, and segmentation errors. These unmodeled perturbations trigger cascading metric …
+  found_on: '2026-12-23'
+- arxiv: '2612.35284'
+  title: Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration
+  date: '2026-12-21'
+  url: https://arxiv.org/abs/2612.35284
+  section: llm
+  subcategory: longterm
+  score: 1.4
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  abstract: 'Agentic manipulation policies (AMP), in which a frontier model stays in the control loop and commands the robot through code and tools, have recently achieved strong results, and with a persistent memory they can learn from experience without weight updates. We applied such agents to a humanoid task: rotating a face-down tabletop on a bench while keeping it flat and supported. In our run, AMP …'
+  found_on: '2026-12-23'
+- arxiv: '2612.35525'
+  title: 'TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models'
+  date: '2026-12-21'
+  url: https://arxiv.org/abs/2612.35525
+  section: llm
+  subcategory: kvcache
+  score: 1.3
+  arxiv_categories:
+  - cs.CV
+  abstract: Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over …
+  found_on: '2026-12-23'
+- arxiv: '2612.35191'
+  title: 'TreeChunk: Memory-Efficient Prefix-Tree Training via Chunked Backpropagation'
+  date: '2026-12-21'
+  url: https://arxiv.org/abs/2612.35191
+  section: llm
+  subcategory: kvcache
+  score: 1.3
+  arxiv_categories:
+  - cs.LG
+  abstract: Agentic reinforcement learning (RL) and multi-turn rollout workloads generate batches of trajectories that share long prefixes, naturally forming prefix trees. While recent tree-attention kernels already achieve FlashAttention-level hardware utilization in both forward and backward passes, training directly on a full prefix tree still exceeds GPU memory because activations scale with the total …
+  found_on: '2026-12-23'
+- arxiv: '2612.35153'
+  title: 'REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation'
+  date: '2026-12-21'
+  url: https://arxiv.org/abs/2612.35153
+  section: unsorted
+  subcategory: unsorted
+  score: 0.0
+  arxiv_categories:
+  - cs.RO
+  abstract: World-action models (WAMs) generate robot actions from predictions of how a scene will evolve. Most WAMs condition on only a short window of recent frames, which is insufficient for long-horizon humanoid whole-body manipulation. As a humanoid turns its torso, task-relevant cues leave the head-camera view, and similar views recur at different task stages. Retaining the full history is impractical, …
+  found_on: '2026-12-23'
 - arxiv: '2612.32931'
   title: 'MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates'
   date: '2026-12-20'
@@ -4384,233 +4616,3 @@ candidates:
   - cs.RO
   abstract: Long-horizon manipulation under uncertainty remains a challenging problem in robotics. We present \ourmethod{}, an algorithm for Visibility-Aware Task and Motion Planning. \ourmethod{} extends existing deterministic task and motion planning solvers to partially observable object rearrangement tasks, while still being able to take advantage of the efficiency and compositional generalization over …
   found_on: '2026-11-13'
-- arxiv: '2611.16714'
-  title: 'Towards Green Text Generation: Memory-Based Speculative Decoding'
-  date: '2026-11-12'
-  url: https://arxiv.org/abs/2611.16714
-  section: llm
-  subcategory: kvcache
-  score: 1.3
-  arxiv_categories:
-  - cs.CL
-  abstract: Speculative decoding accelerates text generation with large language models by letting a cheap draft model propose tokens that a large verifier checks in a single forward pass. We introduce Olifant, a draft model built on a memory-based classifier. It predicts the next token from a four-token window in under 0.3 ms on CPU, requiring no GPU, no backpropagation, and no accelerator memory. We …
-  found_on: '2026-11-13'
-- arxiv: '2611.16487'
-  title: 'HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse'
-  date: '2026-11-12'
-  url: https://arxiv.org/abs/2611.16487
-  section: llm
-  subcategory: memory-arch
-  score: 1.3
-  arxiv_categories:
-  - cs.AI
-  abstract: Embodied agents make decisions by combining information from heterogeneous memory modules, including declarative memory for explicit knowledge, procedural memory for learned routines, and working memory for current observations. During interaction, the memory contents required for decision making change with the agent's state, goal, and task progress, while many contents remain shared across …
-  found_on: '2026-11-13'
-- arxiv: '2611.16590'
-  title: 'AstroMemBench: A Benchmark for Memory Systems in Embodied Spacecraft Agents'
-  date: '2026-11-12'
-  url: https://arxiv.org/abs/2611.16590
-  section: llm
-  subcategory: retrieval
-  score: 1.2
-  arxiv_categories:
-  - cs.AI
-  - cs.RO
-  abstract: Long-term spacecraft autonomy requires embodied agents to use operational history under communication delays, time-critical operations, environmental uncertainty, complex physical interactions, power and computational constraints, and safety and reliability requirements. We introduce AstroMemBench and a Scenario-Challenge-Capability design method that maps these requirements to executable memory …
-  found_on: '2026-11-13'
-- arxiv: '2611.17068'
-  title: Discovering Effective Agent Memory Designs through Program Evolution
-  date: '2026-11-12'
-  url: https://arxiv.org/abs/2611.17068
-  section: unsorted
-  subcategory: unsorted
-  score: 0.0
-  arxiv_categories:
-  - cs.CL
-  - cs.AI
-  abstract: Program evolution provides a promising approach to discover agent memory designs and study the choices underlying their effectiveness. We introduce MAPE, a framework that evolves whole memory programs from minimal seeds through a standardized lifecycle interface and an iterative diagnosis-proposal loop. Experiments on LoCoMo and LongMemEval yield an absolute accuracy gain of up to 12% over …
-  found_on: '2026-11-13'
-- arxiv: '2611.15569'
-  title: 'TraceKV: Policy-Preserving Low-Rank KV Cache Compression for Reasoning Vision-Language Models'
-  date: '2026-11-11'
-  url: https://arxiv.org/abs/2611.15569
-  section: llm
-  subcategory: kvcache
-  score: 7.8
-  arxiv_categories:
-  - cs.CV
-  - cs.AI
-  - cs.LG
-  abstract: Reasoning vision-language models (VLMs) impose substantial KV cache demands from both large multimodal contexts and growing reasoning traces. Low-rank KV compression has emerged as a promising paradigm that stores low-dimensional latents of KV states and can be combined with quantization. However, existing low-rank methods often induce growing predictive policy drift from the dense model when …
-  found_on: '2026-11-13'
-- arxiv: '2611.15315'
-  title: 'MIGRO: A Decoupled and Portable Long-Term Memory System for Language Models'
-  date: '2026-11-11'
-  url: https://arxiv.org/abs/2611.15315
-  section: llm
-  subcategory: longterm
-  score: 4.2
-  arxiv_categories:
-  - cs.AI
-  abstract: Language models evolve, but the observations, revisions, and context accumulated through user interactions should remain usable. Each new model must be able to retrieve past evidence, track revisions, and add new observations. We present MIGRO, a decoupled long-term memory system that treats experience as a persistent state shared across successive language models. MIGRO follows a simple …
-  found_on: '2026-11-13'
-- arxiv: '2611.16073'
-  title: Agentic Computational Algebra
-  date: '2026-11-11'
-  url: https://arxiv.org/abs/2611.16073
-  section: llm
-  subcategory: longterm
-  score: 1.4
-  arxiv_categories:
-  - cs.LG
-  - cs.AI
-  - cs.SC
-  abstract: 'We explore the use of AI agents for solving computational problems in algebra. For the problems we consider, the main challenge is not correctness but \emph{time}: general-purpose algorithms are guaranteed to provide correct solutions but can be prohibitively slow, while reformulations that exploit special structure often allow solving a problem much faster. We propose to use this setting to …'
-  found_on: '2026-11-13'
-- arxiv: '2611.15729'
-  title: 'DISCERN: Preserve at Write, Resolve at Read for Persistent LLM-Agent Memory'
-  date: '2026-11-11'
-  url: https://arxiv.org/abs/2611.15729
-  section: vlm
-  subcategory: episodic
-  score: 1.4
-  arxiv_categories:
-  - cs.AI
-  abstract: Enterprise agents accumulate memory across dozens of sessions in which facts contradict, get superseded, and blur as similarly named entities collide in embedding space. The field treats this as a retrieval problem; we show it is not. On ENT-310, a synthetic enterprise sales-agent memory benchmark of 310 queries (210 answerable, 100 unanswerable), a vanilla Retrieval-Augmented Generation (RAG) …
-  found_on: '2026-11-13'
-- arxiv: '2611.15515'
-  title: 'Incentive-Responsive Agents: A Principal-Agent Framework, Metric Suite, and Runtime Architecture for Long-Lived Personal AI Agents'
-  date: '2026-11-11'
-  url: https://arxiv.org/abs/2611.15515
-  section: llm
-  subcategory: longterm
-  score: 1.4
-  arxiv_categories:
-  - cs.AI
-  - cs.MA
-  abstract: 'Personal AI agents now persist: they hold accounts, mailboxes, long-term memory, and open-ended task streams, yet the dominant way to improve them remains capability-side: prompt engineering, larger models, longer thinking, and retrieval. We argue that long-lived agents are missing an incentive layer. We formalize an incentive not as text in a prompt but as a runtime contract over the agent''s …'
-  found_on: '2026-11-13'
-- arxiv: '2611.15600'
-  title: 'MemCredit: From Relevance to Utility for Decision-Time Memory in Long-Horizon Web Agents'
-  date: '2026-11-11'
-  url: https://arxiv.org/abs/2611.15600
-  section: llm
-  subcategory: memory-arch
-  score: 1.3
-  arxiv_categories:
-  - cs.AI
-  abstract: Large language model (LLM) agents increasingly operate over long Web interaction histories, making memory management critical for reliable and efficient decision making. Existing methods primarily optimize storage, retrieval, or compression, but the memories most semantically relevant to the current state are not necessarily those that most improve the agent's action. We introduce MemCredit, a …
-  found_on: '2026-11-13'
-- arxiv: '2611.14924'
-  title: 'Edge-Native Multimodal RAG: Hardware-Aware Quantization and Architectural Optimization for Consumer GPUs'
-  date: '2026-11-11'
-  url: https://arxiv.org/abs/2611.14924
-  section: llm
-  subcategory: retrieval
-  score: 1.2
-  arxiv_categories:
-  - cs.AI
-  abstract: Deployment of retrieval-augmented generation (RAG) for Edge-AI is constrained by memory and bandwidth limitations. A standard 7B parameter model consumes 14 GB Video Random Access Memory (VRAM) in half-precision (FP16), precluding co-location of vector indices and Key-Value (KV) caches. This paper presents an engineering integration and empirical evaluation of a multimodal RAG framework optimized …
-  found_on: '2026-11-13'
-- arxiv: '2611.15655'
-  title: Can Agents Relive Past Experiences? Diagnosing Event-Affect Decoupling in Affective-Episodic Retrospection
-  date: '2026-11-11'
-  url: https://arxiv.org/abs/2611.15655
-  section: unsorted
-  subcategory: unsorted
-  score: 0.0
-  arxiv_categories:
-  - cs.CL
-  abstract: As memory-augmented agents increasingly support long-term and personalized interactions, reliable recall of emotional experiences while preserving their associated affect becomes necessary. However, existing evaluations usually assess emotion accuracy and factual memory grounding separately, overlooking event-affect correspondence. In this work, we formulate Affective-Episodic Retrospection (AER) …
-  found_on: '2026-11-13'
-- arxiv: '2611.15381'
-  title: Low-Cost Mobile Bimanual Manipulation for Long-Horizon Toilet Cleaning
-  date: '2026-11-11'
-  url: https://arxiv.org/abs/2611.15381
-  section: unsorted
-  subcategory: unsorted
-  score: 0.0
-  arxiv_categories:
-  - cs.RO
-  abstract: Vision-Language-Action (VLA) models have shown promising capabilities for robot manipulation, but their performance on accessible mobile bimanual platforms remains underexplored. We present a low-cost and reproducible mobile bimanual platform integrating two LeRobot SO-101 manipulators with a TurtleBot 4 and a LeRobot-ROS 2 software stack. Using long-horizon toilet cleaning as a case study, we …
-  found_on: '2026-11-13'
-- arxiv: '2611.14949'
-  title: 'RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving'
-  date: '2026-11-11'
-  url: https://arxiv.org/abs/2611.14949
-  section: unsorted
-  subcategory: unsorted
-  score: 0.0
-  arxiv_categories:
-  - cs.AI
-  abstract: Identifying and solving partial differential equations (PDEs) from sampled solution data often requires substantial expert effort in equation discovery, coefficient estimation, and numerical solver configuration, especially under noise and distribution shifts. Can large language model (LLM) agents automate this workflow accurately and efficiently? To investigate this question, we introduce …
-  found_on: '2026-11-13'
-- arxiv: '2611.13903'
-  title: Persistent Metric-Semantic Maritime Scene Memory from Open-Vocabulary 3D Scene Graphs
-  date: '2026-11-10'
-  url: https://arxiv.org/abs/2611.13903
-  section: vla
-  subcategory: spatial-map
-  score: 4.5
-  arxiv_categories:
-  - cs.CV
-  - cs.RO
-  abstract: Three-dimensional scene graphs (3DSGs) can provide robots with persistent metric-semantic representations for spatial reasoning, but the existing methods have primarily been developed for indoor and terrestrial environments. In this paper we investigate how a representative outdoor open-vocabulary method transfers to maritime environments and which adaptations are needed. Our experiments show …
-  found_on: '2026-11-11'
-- arxiv: '2611.14017'
-  title: 'Personalized Memory Rubrics: Learning What to Remember per User via Rubric-Guided Credit Assignment'
-  date: '2026-11-10'
-  url: https://arxiv.org/abs/2611.14017
-  section: llm
-  subcategory: longterm
-  score: 4.2
-  arxiv_categories:
-  - cs.AI
-  abstract: Long-horizon personalized agents maintain an evolving memory by continuously deciding what to add, modify, or discard. However, learning an optimal update policy remains challenging. Conventional training relies solely on terminal question-answering accuracy, yielding a coarse feedback signal that treats all intermediate updates identically. Furthermore, update utility is inherently …
-  found_on: '2026-11-11'
-- arxiv: '2611.13426'
-  title: 'BioMem: Agentic Memory for Biomedical LLM Agents'
-  date: '2026-11-10'
-  url: https://arxiv.org/abs/2611.13426
-  section: llm
-  subcategory: longterm
-  score: 1.4
-  arxiv_categories:
-  - cs.CL
-  abstract: 'Large language models (LLMs) have demonstrated considerable potential in biomedical applications, while agentic memory systems have emerged as a promising approach to preserving and utilizing information across tasks and interactions. However, a fundamental question remains: how effectively and reliably do these systems retain, retrieve, update, and utilize biomedical information? In this study, …'
-  found_on: '2026-11-11'
-- arxiv: '2611.14326'
-  title: When Should Agents Remember? Falsification-Gated Self-Evolution for LLM Agents
-  date: '2026-11-10'
-  url: https://arxiv.org/abs/2611.14326
-  section: llm
-  subcategory: longterm
-  score: 1.4
-  arxiv_categories:
-  - cs.AI
-  - cs.LG
-  abstract: LLM agents increasingly operate in long-horizon, verifier-rich environments, but current self-improvement mechanisms often write episode-derived lessons directly into memory, making local success an unreliable signal for reusable and safe knowledge. This paper addresses the core question of when an experience-derived behavioral update should be admitted into persistent agent state. We propose …
-  found_on: '2026-11-11'
-- arxiv: '2611.14246'
-  title: 'SinkState: On-the-Fly SVD of Recurrent States for Efficient Hybrid LLM Serving'
-  date: '2026-11-10'
-  url: https://arxiv.org/abs/2611.14246
-  section: llm
-  subcategory: kvcache
-  score: 1.3
-  arxiv_categories:
-  - cs.LG
-  abstract: 'Hybrid models combine softmax attention with linear attention, which compresses history into fixed-size recurrent states to balance model quality and inference efficiency. However, linear attention has not pushed this compression to its limit: we find that the queries, keys, and values of linear layers concentrate in a stable, low-dimensional subspace, a phenomenon we call the linear attention …'
-  found_on: '2026-11-11'
-- arxiv: '2611.13966'
-  title: Controlled Knowledge Engineering for Taxonomy Induction with Tool-Grounded LLM Agents and Runtime-Adaptive Policies
-  date: '2026-11-10'
-  url: https://arxiv.org/abs/2611.13966
-  section: llm
-  subcategory: retrieval
-  score: 1.2
-  arxiv_categories:
-  - cs.IR
-  - cs.AI
-  abstract: 'Taxonomies are structured knowledge representations that support semantic search, recommendation, product catalog organization, and retrieval-augmented generation. Their automated construction from a fixed set of candidate entities requires more than plausible text generation: the resulting hierarchy must be complete, structurally valid, and semantically coherent. Large Language Models (LLMs) are …'
-  found_on: '2026-11-11'
