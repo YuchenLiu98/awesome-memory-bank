@@ -4,6 +4,156 @@
 # Everything here is machine-generated; edits are safe to discard.
 
 candidates:
+- arxiv: '2612.40629'
+  title: 'Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory'
+  date: '2026-12-24'
+  url: https://arxiv.org/abs/2612.40629
+  section: llm
+  subcategory: longterm
+  score: 4.2
+  arxiv_categories:
+  - cs.AI
+  - cs.CR
+  abstract: Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or stale memories influence actions with external effects. Malicious memories can steer an agent to populate sensitive tool arguments with unauthorized values. The fundamental problem is that systems conflate the informational use of memory with authority over tool …
+  found_on: '2026-12-25'
+- arxiv: '2612.40302'
+  title: 'SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents'
+  date: '2026-12-24'
+  url: https://arxiv.org/abs/2612.40302
+  section: llm
+  subcategory: longterm
+  score: 4.2
+  arxiv_categories:
+  - cs.AI
+  abstract: Agent-memory systems typically rank records by their usefulness to the current query, but persistent authorization asks whether a record may continue influencing future decisions. We formalize persistent authorization as a sequential decision problem and prove that any binary rule reading a scalar score incurs unavoidable worst-case regret when it conflates states whose optimal keep/archive …
+  found_on: '2026-12-25'
+- arxiv: '2612.40502'
+  title: 'The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache'
+  date: '2026-12-24'
+  url: https://arxiv.org/abs/2612.40502
+  section: llm
+  subcategory: kvcache
+  score: 3.9
+  arxiv_categories:
+  - cs.LG
+  - cs.CL
+  - cs.DC
+  abstract: Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never …
+  found_on: '2026-12-25'
+- arxiv: '2612.40182'
+  title: 'Godwit: Burning Model Weights for KV Cache During a Single Generation'
+  date: '2026-12-24'
+  url: https://arxiv.org/abs/2612.40182
+  section: llm
+  subcategory: kvcache
+  score: 3.9
+  arxiv_categories:
+  - cs.LG
+  - cs.CL
+  abstract: 'A language model that holds its weights fixed has a hard horizon: once the weights $W$ and the growing key-value (KV) cache fill the device memory $M$, generation stops. We study Godwit Endurance Inference (GEI), in which a model with nested sub-configurations burns its own weights during a single generation, downward only, and hands the freed memory to the KV cache. We formulate the problem as …'
+  found_on: '2026-12-25'
+- arxiv: '2612.40671'
+  title: 'Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory'
+  date: '2026-12-24'
+  url: https://arxiv.org/abs/2612.40671
+  section: llm
+  subcategory: agent-exp
+  score: 3.9
+  arxiv_categories:
+  - cs.AI
+  abstract: As large language model (LLM) agents increasingly undertake long-horizon tasks, their ability to accumulate and reuse executable experience across sessions becomes crucial for sustained task performance. Existing memory mechanisms often retain experience as textual records, leaving agents to reconstruct executable procedures for subsequent tasks. Although executable skill libraries enable direct …
+  found_on: '2026-12-25'
+- arxiv: '2612.41283'
+  title: 'HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models'
+  date: '2026-12-24'
+  url: https://arxiv.org/abs/2612.41283
+  section: llm
+  subcategory: kvcache
+  score: 2.6
+  arxiv_categories:
+  - cs.AI
+  abstract: While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation. Existing inter-layer hybrids retain expensive full-attention layers, uniform intra-layer hybrids ignore modality-specific structure, and sparse video methods often preserve the full KV cache. We argue …
+  found_on: '2026-12-25'
+- arxiv: '2612.41075'
+  title: Decomposing the Residue of Deletion Requests in Agent Memory
+  date: '2026-12-24'
+  url: https://arxiv.org/abs/2612.41075
+  section: llm
+  subcategory: longterm
+  score: 1.4
+  arxiv_categories:
+  - cs.CL
+  - cs.CR
+  abstract: Assistants built on large language model agents keep a long-term memory of what users tell them and keep rewriting it into summaries, entity indexes and inferred conclusions. When a user asks the assistant to delete an entry, the request is honoured only if the deleted fact can no longer be recovered from what the memory retains. Recent audits show that it often can, both from items derived from …
+  found_on: '2026-12-25'
+- arxiv: '2612.41207'
+  title: Evolving Agent Expertise from Conversational Feedback
+  date: '2026-12-24'
+  url: https://arxiv.org/abs/2612.41207
+  section: llm
+  subcategory: agent-exp
+  score: 1.3
+  arxiv_categories:
+  - cs.CL
+  abstract: Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback implicitly signals where and how the model should improve. Learning from such feedback is difficult because the signal is both weak and mixed. It is weak because it arrives as free-form text with no success oracle, and because each remark covers only a fragment of what a task requires, so a …
+  found_on: '2026-12-25'
+- arxiv: '2612.40980'
+  title: 'SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models'
+  date: '2026-12-24'
+  url: https://arxiv.org/abs/2612.40980
+  section: llm
+  subcategory: kvcache
+  score: 1.3
+  arxiv_categories:
+  - cs.AI
+  - cs.CL
+  abstract: 'State-space language models replace a growing KV cache with a fixed-size recurrent state, but this state can still become a substantial inference cost at scale. Recent state-pruning methods show that the recurrent state dimension can be reduced considerably while retaining useful model quality, making state pruning a direct lever for reducing inference cost. We study an orthogonal question: once …'
+  found_on: '2026-12-25'
+- arxiv: '2612.40577'
+  title: 'Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists'
+  date: '2026-12-24'
+  url: https://arxiv.org/abs/2612.40577
+  section: llm
+  subcategory: memory-arch
+  score: 1.3
+  arxiv_categories:
+  - cs.AI
+  abstract: 'In visual control, a coding agent can build the controller rather than be the controller. Using a general-purpose coding agent as the online controller requires repeated model calls during each episode, incurring latency and inference cost. We instead concentrate coding-agent computation in development and formulate task compilation: compiling a task or task family into a reusable specialist that …'
+  found_on: '2026-12-25'
+- arxiv: '2612.40741'
+  title: 'R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation'
+  date: '2026-12-24'
+  url: https://arxiv.org/abs/2612.40741
+  section: unsorted
+  subcategory: unsorted
+  score: 0.0
+  arxiv_categories:
+  - cs.RO
+  abstract: 'Robotic manipulation is inherently partially observable: similar observations may require different actions depending on interaction history. Many existing vision-language-action (VLA) and world-action model (WAM) policies learn action generation primarily through action-denoising objectives (e.g., diffusion or flow matching), and memory-augmented extensions often inherit these objectives when …'
+  found_on: '2026-12-25'
+- arxiv: '2612.41020'
+  title: 'Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty'
+  date: '2026-12-24'
+  url: https://arxiv.org/abs/2612.41020
+  section: unsorted
+  subcategory: unsorted
+  score: 0.0
+  arxiv_categories:
+  - cs.AI
+  abstract: When a language agent's history exceeds its context budget, selecting what to retain is challenging because message-level scores can favor repeated information, while pairwise values can miss redundancy that emerges only across larger sets. Existing methods retrieve memories using recency, importance, and relevance, page information between active context and external memory, and link memory …
+  found_on: '2026-12-25'
+- arxiv: '2612.40340'
+  title: Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design
+  date: '2026-12-24'
+  url: https://arxiv.org/abs/2612.40340
+  section: unsorted
+  subcategory: unsorted
+  score: 0.0
+  arxiv_categories:
+  - cs.AI
+  - math.OC
+  abstract: Agentic artificial intelligence (AI) offers a promising pathway to automating complex engineering workflows by translating high-level requirements into executable computational models. Its effectiveness, however, often depends on human-curated workflows and rules that encode substantial domain expertise. This paper casts the automated acquisition of such expertise for spacecraft mission design as …
+  found_on: '2026-12-25'
 - arxiv: '2612.38729'
   title: 'Event-ReHead: Event-Aware Head Retrieval and Memory-Augmented Streaming Video Understanding'
   date: '2026-12-23'
@@ -169,6 +319,41 @@ candidates:
   - cs.LG
   abstract: Language-model agents now act for the same user again and again, on services that keep a linked record of every choice. Deleting the agent's memory is the standard way to protect the user. We show that, against a service that links choices, deletion can reveal more than keeping the memory, because it also resets the randomness that kept the agent's choices consistent. We define this price of …
   found_on: '2026-12-24'
+- arxiv: '2612.39825'
+  title: 'HandyMem: A Live Conversational Memory System for Edge Devices'
+  date: '2026-12-23'
+  url: https://arxiv.org/abs/2612.39825
+  section: llm
+  subcategory: longterm
+  score: 4.2
+  arxiv_categories:
+  - cs.CL
+  abstract: 'AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and one battery with the model that answers. We present HandyMem, an on-device memory with no LLM calls on its write path: it stores raw turns, resolves …'
+  found_on: '2026-12-25'
+- arxiv: '2612.40067'
+  title: 'Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference'
+  date: '2026-12-23'
+  url: https://arxiv.org/abs/2612.40067
+  section: llm
+  subcategory: kvcache
+  score: 1.3
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  - cs.CL
+  abstract: Long-context language-model inference is increasingly limited by the bandwidth and capacity required for the key-value (KV) cache. Many sparse-attention methods rely on the current query to determine which keys to fetch, placing selection on the critical path of attention. We present Predictive Sparse Attention (PSA), a post-training method that predicts which keys to fetch before the query is …
+  found_on: '2026-12-25'
+- arxiv: '2612.39960'
+  title: Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts
+  date: '2026-12-23'
+  url: https://arxiv.org/abs/2612.39960
+  section: llm
+  subcategory: memory-arch
+  score: 1.3
+  arxiv_categories:
+  - cs.CL
+  abstract: Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs. Work on quantization, memory management and edge inference has made local models viable, but this work is typically done in isolation with different hardware and test sets, so there is no real comparison of a local system against …
+  found_on: '2026-12-25'
 - arxiv: '2612.36761'
   title: Learning a Spatial Memory Codec for Video World Models
   date: '2026-12-22'
@@ -4433,187 +4618,3 @@ candidates:
   - cs.AI
   abstract: 'Language agents rely on long-term memory to personalize responses across extended interactions, yet stored facts quietly go stale as the world changes, and an agent often learns that using memory hurt only through delayed feedback after acting on an outdated record. Before the memory store is updated, how far should that negative feedback propagate: should it suppress memory use only on future …'
   found_on: '2026-11-18'
-- arxiv: '2611.23106'
-  title: 'Natural Language Programming: Rethinking Language, Memory, and Cognition in the Era of Generative AI'
-  date: '2026-11-17'
-  url: https://arxiv.org/abs/2611.23106
-  section: llm
-  subcategory: memory-arch
-  score: 1.3
-  arxiv_categories:
-  - cs.CL
-  - cs.AI
-  abstract: 'Generative Artificial Intelligence is transforming the role of natural language in computational systems. In classical Natural Language Processing (NLP), language was treated as an object of computation: something to analyse, classify, translate, or generate. Large Language Models (LLMs) challenge this perspective, enabling natural language to function increasingly as an executable cognitive …'
-  found_on: '2026-11-18'
-- arxiv: '2611.23035'
-  title: 'Storing the Gemma 4 K=V Cache Once: Exact Global-KV Memory Savings in a Paged Serving Engine with Unchanged Attention Kernels'
-  date: '2026-11-17'
-  url: https://arxiv.org/abs/2611.23035
-  section: llm
-  subcategory: kvcache
-  score: 1.3
-  arxiv_categories:
-  - cs.LG
-  - cs.CL
-  - cs.DC
-  abstract: 'In the global attention layers of Gemma 4 31B, the value is the normalized key projection, and the key is the value scaled by a fixed weight, with rotary position encoding on one quarter of its dimensions. The Gemma 4 report states that this design reduces the global KV cache by up to 37.5%, but the open serving engines that we checked still store a full key and a full value: 1,024 values per KV …'
-  found_on: '2026-11-18'
-- arxiv: '2611.22179'
-  title: 'RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn''t'
-  date: '2026-11-17'
-  url: https://arxiv.org/abs/2611.22179
-  section: llm
-  subcategory: retrieval
-  score: 1.2
-  arxiv_categories:
-  - cs.AI
-  abstract: 'Agentic memory research has accumulated extraction, supersession, reflection, and graph synthesis on top of retrieval-augmented generation. However, we found that almost none of those primitives earn their cost in our tested memory benchmarks: we show this with BRIDGE, a deliberately minimal RAG memory with chained observation notes, hybrid BM25 with cosine retrieval, and chronological rendering, …'
-  found_on: '2026-11-18'
-- arxiv: '2611.22102'
-  title: 'EvoDisco: Strategy Discovery for Evolving Agent Memory'
-  date: '2026-11-17'
-  url: https://arxiv.org/abs/2611.22102
-  section: unsorted
-  subcategory: unsorted
-  score: 0.0
-  arxiv_categories:
-  - cs.AI
-  abstract: 'Large language model agents accumulate experience in memory, and how that memory evolves during interaction is as important as what it stores. Recent methods update memory online, yet both the operators that transform memory and the rules that select them remain fixed by design. We propose EvoDisco, which formulates agent memory evolution as evolutionary strategy discovery: the agent must …'
-  found_on: '2026-11-18'
-- arxiv: '2611.23588'
-  title: 'ARISE: Practical Self-Evolving Memory for Accurate and Cost-Efficient Enterprise Agents'
-  date: '2026-11-17'
-  url: https://arxiv.org/abs/2611.23588
-  section: llm
-  subcategory: memory-arch
-  score: 1.3
-  arxiv_categories:
-  - cs.AI
-  - cs.MA
-  abstract: Enterprise LLM agents operate in dynamic environments where foundation models evolve rapidly, workflows update frequently, and deployments need to satisfy accuracy and cost requirements. We propose ARISE (Agent Refinement through Iterative Self-Evaluation), a practical memory architecture in which the agent's memory evolves from its own failures without updating model weights, tools, or workflow …
-  found_on: '2026-11-19'
-- arxiv: '2611.23476'
-  title: 'GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance'
-  date: '2026-11-17'
-  url: https://arxiv.org/abs/2611.23476
-  section: llm
-  subcategory: parametric
-  score: 1.3
-  arxiv_categories:
-  - cs.AI
-  - cs.LG
-  abstract: 'Autonomous AI agents pair a frozen base model with an editable harness of prompts, skills, tool rules, and memory. Recursive self-improvement (RSI) adapts this harness from experience without weight updates, yet self-editing without external graders often backfires: reflection and scalar scores conflate what an edit newly broke with what remains unsolved, causing local regressions, skill …'
-  found_on: '2026-11-19'
-- arxiv: '2611.23427'
-  title: 'Stability Does Not Mirror Plasticity: A Module-Level View of Declarative and Procedural Learning in Transformers'
-  date: '2026-11-17'
-  url: https://arxiv.org/abs/2611.23427
-  section: llm
-  subcategory: agent-exp
-  score: 1.3
-  arxiv_categories:
-  - cs.LG
-  abstract: Plasticity and stability in continual learning are typically studied at the entire-model level and in a task-agnostic manner, yet prior work has reported divergent conclusions across settings. Inspired by cognitive distinctions between declarative and procedural memory, we instead study how plasticity and stability vary across transformer modules and task types. In a controlled synthetic …
-  found_on: '2026-11-19'
-- arxiv: '2611.21216'
-  title: 'MiSTiQ: MicroScaling Trellis Quantization for Extreme KV Cache Compression'
-  date: '2026-11-16'
-  url: https://arxiv.org/abs/2611.21216
-  section: llm
-  subcategory: kvcache
-  score: 7.8
-  arxiv_categories:
-  - cs.LG
-  abstract: Modern large language models (LLMs) increasingly support longer contexts and serve more concurrent requests, increasing both sequence lengths and batch sizes. Both trends increase KV-cache size and memory traffic during inference. KV-cache quantization reduces these costs, with recent approaches using codebook-based vector quantization to achieve extremely low bit widths. However, hardware …
-  found_on: '2026-11-17'
-- arxiv: '2611.20759'
-  title: Instant Weight-Space Consolidation for Long-Term Memory in LLMs
-  date: '2026-11-16'
-  url: https://arxiv.org/abs/2611.20759
-  section: llm
-  subcategory: longterm
-  score: 5.6
-  arxiv_categories:
-  - cs.CL
-  abstract: 'Agentic memory systems give LLMs persistent memory by extracting experience into text and retrieving it at query time, but the model itself does not evolve: however many interactions it has had, it starts each query the same. Extraction errors compound, implicit cross-session patterns that no single fragment states cannot be surfaced, and the construction cost grows with every conversation. …'
-  found_on: '2026-11-17'
-- arxiv: '2611.21485'
-  title: 'Lost in the Hallway: Benchmarking Persistent Spatial Memory Across Revisits'
-  date: '2026-11-16'
-  url: https://arxiv.org/abs/2611.21485
-  section: vla
-  subcategory: spatial-map
-  score: 4.5
-  arxiv_categories:
-  - cs.CV
-  abstract: Persistent spatial understanding is essential for embodied agents to operate reliably in environments they repeatedly encounter. It requires recognizing revisited places despite viewpoint changes, distinguishing them from similar-looking rooms, and updating memories as environments change. Yet existing evaluations often leave physical place identity across separated visits implicit. We introduce …
-  found_on: '2026-11-17'
-- arxiv: '2611.21598'
-  title: 'Mitigating Catastrophic Forgetting with Physics-Indexed Specialist Memory: the Evolutionary Neuroplastic Agent'
-  date: '2026-11-16'
-  url: https://arxiv.org/abs/2611.21598
-  section: llm
-  subcategory: parametric
-  score: 3.9
-  arxiv_categories:
-  - cs.LG
-  - cs.AI
-  - cs.NE
-  abstract: Continual reinforcement learning requires adaptation to changing conditions while preserving performance under previously encountered dynamics. It was investigated whether specialists generated by evolutionary search can provide a reusable memory when combined with environment detection and failure-driven search. The Evolutionary Neuroplastic Agent (ENA) evolves small neural networks without …
-  found_on: '2026-11-17'
-- arxiv: '2611.20605'
-  title: 'AdMem: Expectation-Grounded Procedural Memory for Long-Horizon Task-Solving Agents'
-  date: '2026-11-16'
-  url: https://arxiv.org/abs/2611.20605
-  section: llm
-  subcategory: agent-exp
-  score: 3.9
-  arxiv_categories:
-  - cs.AI
-  abstract: 'An agent that carries memory across tasks is only as good as the entries it keeps. We begin from an observation that is easy to reproduce and uncomfortable for the field: naively accumulating cross-task experience can make an agent \emph{worse} than one with no memory at all. On AgentBoard, a workflow-induction memory solves fewer tasks than a memoryless ReAct agent in seven of eight domains, and …'
-  found_on: '2026-11-17'
-- arxiv: '2611.21478'
-  title: 'Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility'
-  date: '2026-11-16'
-  url: https://arxiv.org/abs/2611.21478
-  section: llm
-  subcategory: retrieval
-  score: 3.6
-  arxiv_categories:
-  - cs.CL
-  abstract: A useful memory need not resemble the question it helps answer. Jetriever ranks each stored memory by Jev's decision score for its usefulness to the current question, replacing similarity search with full-pool utility scoring. On InMind's 125 indirect-query tasks, it places the gold exchange first in 84.8% of cases; matched BM25 and MiniLM controls reach 1.6% and 0.0% when indexing user turns. A …
-  found_on: '2026-11-17'
-- arxiv: '2611.20524'
-  title: 'GaugeRoPE: RoPE-Compatible Executable Latent Attention'
-  date: '2026-11-16'
-  url: https://arxiv.org/abs/2611.20524
-  section: llm
-  subcategory: kvcache
-  score: 2.6
-  arxiv_categories:
-  - cs.LG
-  - cs.CL
-  abstract: Latent KV cache compression reduces memory footprint by mapping historical keys and values into compact representations. However, generic compressed key states require reconstruction to native dimension before applying RoPE and computing attention scores, adding sequence-scaling overhead to the decode path. We characterize when a latent KV representation can serve directly as the execution state …
-  found_on: '2026-11-17'
-- arxiv: '2611.21372'
-  title: Learning What Pairs Miss for Higher-Order Multimodal Alignment
-  date: '2026-11-16'
-  url: https://arxiv.org/abs/2611.21372
-  section: llm
-  subcategory: longterm
-  score: 1.4
-  arxiv_categories:
-  - cs.LG
-  abstract: Contrastive learning beyond two modalities now scores the whole tuple with multilinear products, volumes, and fusion heads, critics that can represent the joint distribution. In practice these critics still behave like bags of pairs. Their negatives break at least two of the three pairs, a single pairwise check rejects them, and when most samples can be solved by pairs the higher-order term …
-  found_on: '2026-11-17'
-- arxiv: '2611.21019'
-  title: 'MemDoctor: Stage-wise Error Attribution and Repair for MLLM Agent Memory'
-  date: '2026-11-16'
-  url: https://arxiv.org/abs/2611.21019
-  section: vlm
-  subcategory: mm-arch
-  score: 1.3
-  arxiv_categories:
-  - cs.CL
-  abstract: Multimodal large language models (MLLMs) now assist users across sessions of images and text, carried by an external memory of what was said and shown. When such an assistant answers wrongly, the failure usually began earlier, in how a record was written, updated or retrieved, and the answer alone does not say where. We formalize multimodal memory as four stages, Write, Update, Retrieve and …
-  found_on: '2026-11-17'
